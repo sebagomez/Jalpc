@@ -2,5 +2,5 @@
 
 label: Ability
 id : cs
-aspects: .NET (C# - .NET Core), Docker, Cloud (AWS - Bluemix - Azure), Kubernetes, SQL, NoSQL, Running, Soft
-percentage: 90, 85, 80, 75,85, 50, 100, 90
+aspects: Cloud Native, Observability, Cloud Providers, Kubernetes, CI/CD, Programming, Running, Scripting
+percentage: 90, 80, 90, 90, 80, 75, 65, 85
