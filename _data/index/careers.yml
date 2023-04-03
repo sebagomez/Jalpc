@@ -12,7 +12,7 @@
   job:
     detail: Online Programmer
     i18n: company_a_job
-  icon: fa-plus-square
+  icon: fa-cloud
   present: true
 
 - name:
@@ -41,7 +41,7 @@
   job:
     detail: Sr. Software Engineer
     i18n: company_a_job
-  icon: fa-plus-square
+  icon: fa-code
 
 - name:
     detail: Plusvalia Labs
@@ -55,7 +55,7 @@
   job:
     detail: Software Architect & Tech Evangelist
     i18n: company_b_job
-  icon: fa-plus-square
+  icon: fa-code
 
 - name:
     detail: Poder Judicial del Uruguay (Judiciary of Uruguay)
@@ -83,7 +83,7 @@
   job:
     detail: Security Administrator
     i18n: company_b_job
-  icon: fa-plus-square
+  icon: fa-terminal
 
 - name:
     detail: ST Consultores
