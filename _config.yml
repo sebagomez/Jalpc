@@ -2,7 +2,7 @@
 
 # Website settings
 title: sebagomez
-description: Seba Gomez's blog,use Jekyll and github pages.
+description: Sebastián Gómez's site, use Jekyll and github pages.
 keywords: SebaGomez,Jalpc,Jekyll,github,gh-pages,Docker
 # baseurl: # if you have suburl as homepage like '/homepage', please change it to '/homepage' and your repo's name should be 'homepage'
 url: http://sebagomez.github.io  # url should be 'http://<github_username>.github.io/homepage' as before
@@ -14,13 +14,13 @@ author:  # change following line to your infomation.
   name: sebagomez  # Be used at blog posts' author.
   first_name: Sebastián  # Be used at index page about me section.
   last_name: Gómez  # Be used at index page about me section.
-  avatar: /static/assets/img/landing/SebaAvatar.jpg  # upload your avatar at directory and edit it.
+  avatar: /static/assets/img/landing/SebaGomez.jpg  # upload your avatar at directory and edit it.
   github_username: sebagomez  # Leave blank if you don't have now
   linkedin_id: sebagomez # Leave blank if you don't have now
   facebook_username:   # Leave blank if you don't have now
   twitter_username: sebagomez  # Leave blank if you don't have now
   email: sebastiangomezcorrea [at] Google Email Service, you know, the one that starts with a G  # Leave blank if you don't have now
-  cv: https://zety.com/mycv/sebagomez  # An online CV can be printed as PDF, leave blank if you don't have now
+  # cv: https://zety.com/mycv/sebagomez  # An online CV can be printed as PDF, leave blank if you don't have now
   # skill icons are on avatar's left and right side. Reference urls are http://fontawesome.io/ and http://fizzed.com/oss/font-mfizz
   skill_icon1:
     - name: fa-code

@@ -8,12 +8,12 @@
   img: /static/assets/img/landing/SSIS-Azure-Cloud-Storage-Task.png
   desc: Manage your Azure Storage blobs, tables and queues from https://azurestorage.azurewebsites.net/
 
-- name: VSProlog
-  i18n: VSProlog
+- name: dotnet operator sdk
+  i18n: dotnet-operator-sdk
   gh_user: sebagomez
-  repo: vsprolog
-  img: /static/assets/img/landing/VSProlog.png
-  desc: Visual Studio extension that enables syntax coloring for Prolog
+  repo: dotnet-operator-sdk
+  img: /static/assets/img/landing/K8sControllerSDK.png
+  desc: .NET SDK for building Kubernetes Operators
 
 - name: shelltwit
   i18n: shelltwit
