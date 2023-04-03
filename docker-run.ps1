@@ -1,6 +1,6 @@
 $currDir = (Get-Location).Path -replace '\\','/'
 
-docker run --rm -v ${currDir}:/srv/jekyll -p 4000:4000 -it jekyll/builder:3 bash
+docker run --rm -v ${currDir}:/srv/jekyll -p 4000:4000 -it jekyll/builder:4 bash
 
 # jekyll build
 # jekyll serve

@@ -18,7 +18,8 @@ GEM
     webrick (1.7.0)
 
 PLATFORMS
-  x86_64-linux-musl
+  ruby
+  x86_64-linux
 
 DEPENDENCIES
   jekyll-watch (~> 2.2)
