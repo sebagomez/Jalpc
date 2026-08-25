@@ -7,3 +7,6 @@ _site
 node_modules
 npm-debug.log
 
+# generated icon cheatsheet (regenerate from static/assets/app-20181120.min.css)
+_icons.html
+
